@@ -220,7 +220,7 @@
         "AES-256-GCM"
       ],
       "hpke": {
-        "kem": "TBD (confirm against the IANA HPKE registry)",
+        "kem": "0x0042",
         "kdf": "0x0002",
         "aead": "0x0002"
       },
