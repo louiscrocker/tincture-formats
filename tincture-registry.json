@@ -656,6 +656,52 @@
       "nearestFor": []
     },
     {
+      "id": "0x0611",
+      "name": "MLKEM1024-HKDF384",
+      "class": "key-agreement",
+      "algorithms": [
+        "ML-KEM-1024",
+        "HKDF-SHA-384"
+      ],
+      "state": "provisional",
+      "fips": false,
+      "web": false,
+      "cnsa2": true,
+      "pq": "pq",
+      "aliases": [],
+      "references": [
+        "FIPS 203",
+        "RFC 5869"
+      ],
+      "nearestFor": []
+    },
+    {
+      "id": "0x0612",
+      "name": "MLKEM1024-P384-HKDF384",
+      "class": "key-agreement",
+      "algorithms": [
+        "ML-KEM-1024",
+        "ECDH-P384",
+        "SHA3-256",
+        "HKDF-SHA-384"
+      ],
+      "state": "provisional",
+      "fips": false,
+      "web": false,
+      "cnsa2": false,
+      "pq": "hybrid",
+      "aliases": [
+        "MLKEM1024-P384"
+      ],
+      "references": [
+        "FIPS 203",
+        "NIST SP 800-56A Rev. 3",
+        "draft-irtf-cfrg-concrete-hybrid-kems-04",
+        "RFC 5869"
+      ],
+      "nearestFor": []
+    },
+    {
       "id": "0x0701",
       "name": "AES-KWP-256",
       "class": "key-wrap",
