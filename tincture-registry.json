@@ -640,6 +640,7 @@
       "algorithms": [
         "X25519",
         "ML-KEM-768",
+        "SHA3-256",
         "HKDF-SHA-256"
       ],
       "state": "provisional",
@@ -647,10 +648,13 @@
       "web": false,
       "cnsa2": false,
       "pq": "hybrid",
-      "aliases": [],
+      "aliases": [
+        "MLKEM768-X25519"
+      ],
       "references": [
         "RFC 7748",
         "FIPS 203",
+        "draft-irtf-cfrg-concrete-hybrid-kems-04",
         "RFC 5869"
       ],
       "nearestFor": []
