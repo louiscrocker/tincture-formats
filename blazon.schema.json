@@ -192,6 +192,7 @@
           "properties": { "max_calls_per_minute": { "type": "integer", "minimum": 1 }, "max_bytes_per_call": { "$ref": "#/$defs/size" } }
         },
         "reveal": { "type": "boolean" },
+        "persist": { "type": "boolean", "description": "agree profiles only: the agreed key is written to the key store and survives a restart. This gives up forward secrecy. Default false: the key is held in memory only." },
         "export": { "type": "boolean" },
         "import": { "type": "boolean" },
         "min_tier": { "$ref": "#/$defs/tier" },
